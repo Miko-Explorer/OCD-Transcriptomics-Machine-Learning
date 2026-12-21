@@ -1,6 +1,6 @@
 # OCD Transcriptomics & Machine Learning
 
-Use the 12 CSV exports from Prompts 1 and 2. The dashboard reads existing results and computes display summaries only. Leave the raw dataset, R script and notebook outside the app folder.
+The dashboard reads existing results and computes display summaries only. Leave the raw dataset, R script and notebook outside the app folder.
 
 ## Start in Windows PowerShell
 
