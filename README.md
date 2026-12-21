@@ -1,13 +1,13 @@
 # OCD Transcriptomics & Machine Learning
 
-This project explores gene expression patterns in OCD and neurological controls using transcriptomics, PCA and machine learning. The Streamlit dashboard reads 12 CSV exports and computes display summaries. Keep the raw dataset, R script and notebook outside the app folder.
+This project explores gene expression patterns in OCD and neurological controls using transcriptomics, PCA and machine learning. The Streamlit dashboard reads 12 CSV exports and computes display summaries. The R script and Python notebook are stored in Data Analysis, while the source gene counts are stored in Original Dataset.
 
 ## Setup
 
 Open the project root in VS Code and ensure `.streamlit/config.toml` is present. The dashboard was tested with Python 3.12. Run these commands in PowerShell.
 
 ```powershell
-python -m pip install -r "Project Directory/requirements.txt"
+python -m pip install -r requirements.txt
 python -m streamlit run "Project Directory/app.py"
 ```
 
@@ -15,16 +15,56 @@ Open the local URL shown in the terminal. Press Ctrl+C to stop Streamlit.
 
 ## Folder structure
 
-Keep Project Directory, Dashboard Data and .streamlit in the project root.
+```text
+LE4 Hackathon/
+├── .streamlit/
+│   └── config.toml
+├── Dashboard Data/
+│   ├── ensemble_ml/
+│   │   ├── pair_metrics.csv
+│   │   └── predictions.csv
+│   ├── pca_ml/
+│   │   ├── scores.csv
+│   │   └── variance.csv
+│   └── transcriptomics/
+│       ├── collapsed/
+│       │   ├── gene_results.csv
+│       │   ├── groups.csv
+│       │   ├── heatmap.csv
+│       │   └── rules.csv
+│       └── separate/
+│           ├── gene_results.csv
+│           ├── groups.csv
+│           ├── heatmap.csv
+│           └── rules.csv
+├── Data Analysis/
+│   ├── OCD_ML_PCA_Ensemble.ipynb
+│   └── OCD_Transcriptomics.R
+├── Original Dataset/
+│   └── GSE328351_gene_counts_all_samples.csv
+├── Project Directory/
+│   ├── app.py
+│   └── backend.py
+├── Prompt Directory/
+│   ├── prompt_1.md
+│   ├── prompt_2.md
+│   └── prompt_3.md
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
 
-| Folder | Required files |
-|---|---|
-| .streamlit | config.toml |
-| Project Directory | app.py, backend.py, requirements.txt, README.md |
-| Dashboard Data/transcriptomics/collapsed | groups.csv, gene_results.csv, rules.csv, heatmap.csv |
-| Dashboard Data/transcriptomics/separate | groups.csv, gene_results.csv, rules.csv, heatmap.csv |
-| Dashboard Data/pca_ml | variance.csv, scores.csv |
-| Dashboard Data/ensemble_ml | pair_metrics.csv, predictions.csv |
+- **Dashboard Data:** CSV exports used by the Streamlit dashboard.
+- **Data Analysis:** R transcriptomics and Python PCA and ensemble analysis.
+- **Original Dataset:** Source gene counts from GEO accession GSE328351.
+- **Project Directory:** Streamlit frontend and backend.
+- **Prompt Directory:** Project development prompts.
+
+The dashboard requires the CSV exports, app scripts, theme configuration and root-level requirements.txt. The raw dataset and analysis files are not needed at runtime.
+
+## Streamlit deployment
+
+Deploy the GitHub repository from the main branch using `Project Directory/app.py` as the main file path. Keep requirements.txt and .streamlit/config.toml at the repository root. Python 3.12 was used for local testing.
 
 ## Dashboard features
 
@@ -42,4 +82,4 @@ The 12 overlapping test pairs reuse seven participants. Each pair contains two t
 - **Missing or invalid files.** Restore the R or Python CSV exports with their original headers and filenames. Refresh the dashboard.
 - **Unavailable heatmaps.** Both heatmap exports contain headers only. Verified gene mappings are required to display heatmaps and coverage. Zero significant genes is a valid result.
 - **Empty tables.** Clear the search and select All genes and Both directions. Use the sidebar arrow and scroll inside wide tables on smaller screens.
-- **Import errors.** Install and run within the same Python environment. Only Streamlit, pandas and Plotly are required.
+- **Dependency installation errors.** Keep requirements.txt at the repository root to avoid path parsing errors during deployment. For local import errors, install and run within the same Python environment. Only Streamlit, pandas and Plotly are required.
