@@ -18,7 +18,8 @@ Open the local URL shown in the terminal. Press Ctrl+C to stop Streamlit.
 ```text
 LE4 Hackathon/
 ├── .streamlit/
-│   └── config.toml
+│   ├── config.toml
+│   └── README.md
 ├── Dashboard Data/
 │   ├── ensemble_ml/
 │   │   ├── pair_metrics.csv
@@ -26,25 +27,28 @@ LE4 Hackathon/
 │   ├── pca_ml/
 │   │   ├── scores.csv
 │   │   └── variance.csv
-│   └── transcriptomics/
-│       ├── collapsed/
-│       │   ├── gene_results.csv
-│       │   ├── groups.csv
-│       │   ├── heatmap.csv
-│       │   └── rules.csv
-│       └── separate/
-│           ├── gene_results.csv
-│           ├── groups.csv
-│           ├── heatmap.csv
-│           └── rules.csv
+│   ├── transcriptomics/
+│   │   ├── collapsed/
+│   │   │   ├── gene_results.csv
+│   │   │   ├── groups.csv
+│   │   │   ├── heatmap.csv
+│   │   │   └── rules.csv
+│   │   └── separate/
+│   │       ├── gene_results.csv
+│   │       ├── groups.csv
+│   │       ├── heatmap.csv
+│   │       └── rules.csv
+│   └── README.md
 ├── Data Analysis/
 │   ├── OCD_ML_PCA_Ensemble.ipynb
-│   └── OCD_Transcriptomics.R
+│   ├── OCD_Transcriptomics.R
+│   └── README.md
 ├── Original Dataset/
 │   └── GSE328351_gene_counts_all_samples.csv
 ├── Project Directory/
 │   ├── app.py
-│   └── backend.py
+│   ├── backend.py
+│   └── README.md
 ├── Prompt Directory/
 │   ├── prompt_1.md
 │   ├── prompt_2.md
