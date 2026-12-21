@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# R and RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Credentials
+.env
+.streamlit/secrets.toml
+
+# Raw dataset
+Dataset/
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Raw dataset and prompts
+Prompt Directory/

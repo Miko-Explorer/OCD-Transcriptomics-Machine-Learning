@@ -1,0 +1,32 @@
+[theme]
+base = "dark"
+primaryColor = "#64D9C4"
+backgroundColor = "#0B1421"
+secondaryBackgroundColor = "#162337"
+textColor = "#E6EDF5"
+linkColor = "#81E2CF"
+borderColor = "#33465D"
+dataframeBorderColor = "#33465D"
+dataframeHeaderBackgroundColor = "#1A2A3E"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "medium"
+
+# Alert colors stay readable on dark backgrounds.
+redColor = "#FF9699"
+redBackgroundColor = "#3A202D"
+redTextColor = "#FFD0D1"
+yellowColor = "#EFC274"
+yellowBackgroundColor = "#382B20"
+yellowTextColor = "#FCE1A3"
+blueColor = "#86BCFF"
+blueBackgroundColor = "#172E4A"
+blueTextColor = "#C0DDFF"
+greenColor = "#79D8AE"
+greenBackgroundColor = "#19362F"
+greenTextColor = "#C2F2DE"
+
+[theme.sidebar]
+backgroundColor = "#111F30"
+secondaryBackgroundColor = "#1C2D42"
+borderColor = "#33465D"

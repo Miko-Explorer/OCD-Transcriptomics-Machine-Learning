@@ -1,0 +1,73 @@
+pair_id,is_original,model,accuracy,precision,recall,specificity,f1,balanced_accuracy,roc_auc,mcc,kappa
+P01,False,Logistic Regression,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P01,False,Decision Tree,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P01,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P01,False,Random Forest,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P01,False,Gradient Boosting,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P01,False,Voting Classifier,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P02,False,Logistic Regression,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,-1.0
+P02,False,Decision Tree,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,-1.0
+P02,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P02,False,Random Forest,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,-1.0
+P02,False,Gradient Boosting,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,-1.0
+P02,False,Voting Classifier,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,-1.0
+P03,False,Logistic Regression,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P03,False,Decision Tree,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P03,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P03,False,Random Forest,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P03,False,Gradient Boosting,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P03,False,Voting Classifier,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P04,False,Logistic Regression,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P04,False,Decision Tree,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P04,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P04,False,Random Forest,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P04,False,Gradient Boosting,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P04,False,Voting Classifier,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P05,False,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+P05,False,Decision Tree,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P05,False,KNN,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P05,False,Random Forest,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P05,False,Gradient Boosting,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P05,False,Voting Classifier,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P06,False,Logistic Regression,0.5,0.5,1.0,0.0,0.6666666666666666,0.5,0.0,,0.0
+P06,False,Decision Tree,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,-1.0
+P06,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P06,False,Random Forest,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,-1.0
+P06,False,Gradient Boosting,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,-1.0
+P06,False,Voting Classifier,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,-1.0
+P07,False,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+P07,False,Decision Tree,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P07,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P07,False,Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+P07,False,Gradient Boosting,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P07,False,Voting Classifier,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P08,False,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+P08,False,Decision Tree,0.5,0.5,1.0,0.0,0.6666666666666666,0.5,0.5,,0.0
+P08,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P08,False,Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+P08,False,Gradient Boosting,0.5,0.5,1.0,0.0,0.6666666666666666,0.5,0.5,,0.0
+P08,False,Voting Classifier,0.5,0.5,1.0,0.0,0.6666666666666666,0.5,1.0,,0.0
+P09,False,Logistic Regression,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P09,False,Decision Tree,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P09,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P09,False,Random Forest,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P09,False,Gradient Boosting,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P09,False,Voting Classifier,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P10,False,Logistic Regression,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P10,False,Decision Tree,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P10,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P10,False,Random Forest,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P10,False,Gradient Boosting,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P10,False,Voting Classifier,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P11,True,Logistic Regression,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P11,True,Decision Tree,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P11,True,KNN,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P11,True,Random Forest,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P11,True,Gradient Boosting,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P11,True,Voting Classifier,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P12,False,Logistic Regression,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P12,False,Decision Tree,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P12,False,KNN,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0
+P12,False,Random Forest,0.5,,0.0,1.0,0.0,0.5,1.0,,0.0
+P12,False,Gradient Boosting,0.5,,0.0,1.0,0.0,0.5,0.5,,0.0
+P12,False,Voting Classifier,0.5,,0.0,1.0,0.0,0.5,0.0,,0.0

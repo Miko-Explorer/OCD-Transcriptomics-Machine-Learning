@@ -1,0 +1,145 @@
+pair_id,is_original,model,actual,predicted,ocd_probability
+P01,False,Logistic Regression,1,0,0.0056707580955250615
+P01,False,Logistic Regression,0,0,0.00011132379658032088
+P01,False,Decision Tree,1,0,0.0
+P01,False,Decision Tree,0,0,0.0
+P01,False,KNN,1,0,0.3333333333333333
+P01,False,KNN,0,0,0.3333333333333333
+P01,False,Random Forest,1,0,0.35
+P01,False,Random Forest,0,0,0.16
+P01,False,Gradient Boosting,1,0,1.768951466973391e-05
+P01,False,Gradient Boosting,0,0,1.768951466973391e-05
+P01,False,Voting Classifier,1,0,0.13780435618870562
+P01,False,Voting Classifier,0,0,0.09869246932891666
+P02,False,Logistic Regression,1,0,0.27481654023203717
+P02,False,Logistic Regression,0,1,0.9986461270207371
+P02,False,Decision Tree,1,0,0.0
+P02,False,Decision Tree,0,1,1.0
+P02,False,KNN,1,0,0.3333333333333333
+P02,False,KNN,0,0,0.3333333333333333
+P02,False,Random Forest,1,0,0.49
+P02,False,Random Forest,0,1,0.7
+P02,False,Gradient Boosting,1,0,1.768951466973391e-05
+P02,False,Gradient Boosting,0,1,0.9999740282666121
+P02,False,Voting Classifier,1,0,0.21963351261600805
+P02,False,Voting Classifier,0,1,0.8063906977241364
+P03,False,Logistic Regression,1,0,0.0009882109789935568
+P03,False,Logistic Regression,0,0,0.0005499982243048655
+P03,False,Decision Tree,1,0,0.0
+P03,False,Decision Tree,0,0,0.0
+P03,False,KNN,1,0,0.3333333333333333
+P03,False,KNN,0,0,0.3333333333333333
+P03,False,Random Forest,1,0,0.35
+P03,False,Random Forest,0,0,0.1
+P03,False,Gradient Boosting,1,0,1.768951466973391e-05
+P03,False,Gradient Boosting,0,0,1.768951466973391e-05
+P03,False,Voting Classifier,1,0,0.13686784676539931
+P03,False,Voting Classifier,0,0,0.08678020421446157
+P04,False,Logistic Regression,1,0,0.006725386232843679
+P04,False,Logistic Regression,0,0,0.37636988295818663
+P04,False,Decision Tree,1,0,0.0
+P04,False,Decision Tree,0,0,0.0
+P04,False,KNN,1,0,0.3333333333333333
+P04,False,KNN,0,0,0.3333333333333333
+P04,False,Random Forest,1,0,0.29
+P04,False,Random Forest,0,0,0.32
+P04,False,Gradient Boosting,1,0,1.768951466973391e-05
+P04,False,Gradient Boosting,0,0,1.768951466973391e-05
+P04,False,Voting Classifier,1,0,0.12601528181616933
+P04,False,Voting Classifier,0,0,0.20594418116123797
+P05,False,Logistic Regression,1,1,0.888291235332814
+P05,False,Logistic Regression,0,0,0.0007123429931390412
+P05,False,Decision Tree,1,0,0.0
+P05,False,Decision Tree,0,0,0.0
+P05,False,KNN,1,0,0.3333333333333333
+P05,False,KNN,0,0,0.0
+P05,False,Random Forest,1,0,0.48
+P05,False,Random Forest,0,0,0.14
+P05,False,Gradient Boosting,1,0,1.768951466973391e-05
+P05,False,Gradient Boosting,0,0,1.768951466973391e-05
+P05,False,Voting Classifier,1,0,0.34032845163616343
+P05,False,Voting Classifier,0,0,0.02814600650156176
+P06,False,Logistic Regression,1,1,0.9816016036241416
+P06,False,Logistic Regression,0,1,0.9995388022808229
+P06,False,Decision Tree,1,0,0.0
+P06,False,Decision Tree,0,1,1.0
+P06,False,KNN,1,0,0.3333333333333333
+P06,False,KNN,0,0,0.3333333333333333
+P06,False,Random Forest,1,0,0.41
+P06,False,Random Forest,0,1,0.51
+P06,False,Gradient Boosting,1,0,1.768951466973391e-05
+P06,False,Gradient Boosting,0,1,0.9999740282666121
+P06,False,Voting Classifier,1,0,0.3449905252944289
+P06,False,Voting Classifier,0,1,0.7685692327761536
+P07,False,Logistic Regression,1,1,0.8387367592033941
+P07,False,Logistic Regression,0,0,0.018523195947566788
+P07,False,Decision Tree,1,0,0.0
+P07,False,Decision Tree,0,0,0.0
+P07,False,KNN,1,0,0.3333333333333333
+P07,False,KNN,0,0,0.3333333333333333
+P07,False,Random Forest,1,1,0.53
+P07,False,Random Forest,0,0,0.34
+P07,False,Gradient Boosting,1,0,1.768951466973391e-05
+P07,False,Gradient Boosting,0,0,1.768951466973391e-05
+P07,False,Voting Classifier,1,0,0.34041755641027943
+P07,False,Voting Classifier,0,0,0.13837484375911396
+P08,False,Logistic Regression,1,1,0.9955982043124221
+P08,False,Logistic Regression,0,0,0.2715232772117196
+P08,False,Decision Tree,1,1,1.0
+P08,False,Decision Tree,0,1,1.0
+P08,False,KNN,1,0,0.3333333333333333
+P08,False,KNN,0,0,0.3333333333333333
+P08,False,Random Forest,1,1,0.6
+P08,False,Random Forest,0,0,0.39
+P08,False,Gradient Boosting,1,1,0.9999740282666121
+P08,False,Gradient Boosting,0,1,0.9999740282666121
+P08,False,Voting Classifier,1,1,0.7857811131824735
+P08,False,Voting Classifier,0,1,0.5989661277623329
+P09,False,Logistic Regression,1,0,1.7916087628022592e-07
+P09,False,Logistic Regression,0,0,0.003005199774621247
+P09,False,Decision Tree,1,0,0.0
+P09,False,Decision Tree,0,0,0.0
+P09,False,KNN,1,0,0.0
+P09,False,KNN,0,0,0.3333333333333333
+P09,False,Random Forest,1,0,0.24
+P09,False,Random Forest,0,0,0.1
+P09,False,Gradient Boosting,1,0,1.768951466973391e-05
+P09,False,Gradient Boosting,0,0,1.768951466973391e-05
+P09,False,Voting Classifier,1,0,0.0480035737351092
+P09,False,Voting Classifier,0,0,0.08727124452452487
+P10,False,Logistic Regression,1,0,3.236370652737239e-06
+P10,False,Logistic Regression,0,0,0.004407023539132055
+P10,False,Decision Tree,1,0,0.0
+P10,False,Decision Tree,0,0,0.0
+P10,False,KNN,1,0,0.0
+P10,False,KNN,0,0,0.0
+P10,False,Random Forest,1,0,0.12
+P10,False,Random Forest,0,0,0.13
+P10,False,Gradient Boosting,1,0,1.768951466973391e-05
+P10,False,Gradient Boosting,0,0,1.768951466973391e-05
+P10,False,Voting Classifier,1,0,0.024004185177064492
+P10,False,Voting Classifier,0,0,0.02688494261076036
+P11,True,Logistic Regression,1,0,1.224865937441386e-07
+P11,True,Logistic Regression,0,0,1.1019582096437072e-05
+P11,True,Decision Tree,1,0,0.0
+P11,True,Decision Tree,0,0,0.0
+P11,True,KNN,1,0,0.0
+P11,True,KNN,0,0,0.0
+P11,True,Random Forest,1,0,0.25
+P11,True,Random Forest,0,0,0.25
+P11,True,Gradient Boosting,1,0,1.768951466973391e-05
+P11,True,Gradient Boosting,0,0,1.768951466973391e-05
+P11,True,Voting Classifier,1,0,0.0500035624002527
+P11,True,Voting Classifier,0,0,0.05000574181935323
+P12,False,Logistic Regression,1,0,8.311556396971795e-07
+P12,False,Logistic Regression,0,0,0.0022071101148619654
+P12,False,Decision Tree,1,0,0.0
+P12,False,Decision Tree,0,0,0.0
+P12,False,KNN,1,0,0.0
+P12,False,KNN,0,0,0.3333333333333333
+P12,False,Random Forest,1,0,0.32
+P12,False,Random Forest,0,0,0.15
+P12,False,Gradient Boosting,1,0,1.768951466973391e-05
+P12,False,Gradient Boosting,0,0,1.768951466973391e-05
+P12,False,Voting Classifier,1,0,0.0640037041340619
+P12,False,Voting Classifier,0,0,0.097111626592573
